@@ -2,4 +2,18 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="green">#1ED760</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="dark_gray">#757575</color>
+    <color name="accent_green">#00E676</color>
+    <color name="soft_green">#E8F5E9</color>
+    <color name="soft_blue">#E3F2FD</color>
+    <color name="soft_red">#FFEBEE</color>
+    <color name="soft_purple">#F3E5F5</color>
+    <color name="navy">#1A237E</color>
+    <color name="orange">#FF9800</color>
+    <color name="light_orange">#FFF3E0</color>
+    <color name="blue_water">#2196F3</color>
+    <color name="dark_card_bg">#122329</color>
+    <color name="chart_green">#00E676</color>
 </resources>
